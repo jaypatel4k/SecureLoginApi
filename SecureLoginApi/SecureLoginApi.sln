@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureLoginApi", "SecureLoginApi.csproj", "{1218CE68-59A9-434E-B0CB-C432BDF20888}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1218CE68-59A9-434E-B0CB-C432BDF20888}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1218CE68-59A9-434E-B0CB-C432BDF20888}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1218CE68-59A9-434E-B0CB-C432BDF20888}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1218CE68-59A9-434E-B0CB-C432BDF20888}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {69C3A643-944F-4F55-AD0B-66E71DBF91C0}
+	EndGlobalSection
+EndGlobal
